@@ -1,3 +1,9 @@
+//Program HouseApplication.java
+//November 10, 2026
+//Program utilses methods to make an image of a house
+
+
+
 package mastery;
 
 public class HouseApplication {
@@ -30,3 +36,21 @@ public class HouseApplication {
         
     }
 }
+
+
+
+
+
+/*ScreenDump
+ * 
+   /\  
+  /  \ 
+ /    \ 
+/______\
+|      |
+|      |
+|      |
+|______|
+   **   
+   *********** 
+*/
