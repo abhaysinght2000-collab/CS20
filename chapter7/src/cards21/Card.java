@@ -1,4 +1,4 @@
-package mastery;
+package cards21;
 
 import java.util.Random;
 

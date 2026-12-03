@@ -1,4 +1,4 @@
-package mastery;
+package cards21;
 
 	/**
 	 * Hand class.
@@ -67,4 +67,4 @@ package mastery;
 	}
 
 
-}
+
