@@ -1,3 +1,10 @@
+//Program cards21.java
+//November 30, 2026
+//Basic version of black jack game
+
+
+
+
 package cards21;
 
 
@@ -50,4 +57,16 @@ public class Cards21 {
 		}
     }
 }
+
+/**
+Your hand: 8, 7 (Total: 15)
+Do you want a third card (y/n)? y
+Your hand: 8, 7, 5 (Total: 20)
+Computer hand: 9, 6, 4 (Total: 19)
+You win!
+
+Play again (y/n)? y
+
+
+*/
 

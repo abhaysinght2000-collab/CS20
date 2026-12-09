@@ -42,7 +42,7 @@ public static void main(String[] args) {
 
         switch (option) {
             case 1:
-                System.out.printf("Total in bank: $%.2f%n", bank.getTotal());
+                System.out.printf("Total in bank:", bank.getTotal());
                 break;
             case 2:
                 bank.addCoin(1);
