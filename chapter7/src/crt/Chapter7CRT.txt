@@ -1,0 +1,18 @@
+﻿1. The private members like radius are encapsulated. It would need to be public to be accessed across the rest of the code.
+2. The constructor must have the exact same name as the class. For example, a class named Circle needs a constructor named Circle.
+3. Private: Members marked as private can only be used inside the same class they were created in.
+Public: Members marked as public can be used by any other class in the program.
+4. It is invalid because it calls a private method, so for it to work the method has to be public.
+5. Class Analysis     a) Name of the class: Foo
+b) Name of the data member: x ,you can tell from setX and getX
+c) Accessor method: getX
+d) Modifier method: setX
+e) Helper method: factor ,you can tell because it is private and helps out other methods inside the class)
+f) Name of the constructor: Foo
+g) How many method members are there? 4 (setX, getX, calculate, and factor). Constructors don't count as regular methods.
+6. A class is the main blueprint and template for the project. Meanwhile, an object is the specific piece inside the class that acts as the real-world instance.
+9.a) z is a constant because it uses the final keyword, which means its value can't be changed.
+b) x and y are variables because they don't use the final keyword, so their values are able to change.
+c) y is an instance member because it doesn't use the static keyword, meaning each object gets its own copy.
+d) x and z are class members because they use the static keyword, meaning they belong to the class and get shared by all objects.
+   11. Overriding and overloading both allow you to use the same method name more than once in your code.

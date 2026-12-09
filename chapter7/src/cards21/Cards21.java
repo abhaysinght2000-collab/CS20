@@ -28,18 +28,18 @@ public class Cards21 {
 			    System.out.print("Do you want a third card (y/n)? ");
 			    choice = input.next();
 
-			    if (choice.equals("y")) {
+	  if (choice.equals("y")) {
 			        player.hit();
 			        System.out.println("Your hand: " + player);
 			    }
 
-			    if (computer.getScore() < 16) {
+	if (computer.getScore() < 16) {
 			        computer.hit();
 			    }
 
 			    System.out.println("Computer hand: " + computer);
 
-			    if (player.getScore() > 21) {
+	 if (player.getScore() > 21) {
 			        System.out.println("You went over 21. Computer wins!");
 			    } else if (computer.getScore() > 21) {
 			        System.out.println("Computer went over 21. You win!");
@@ -51,11 +51,9 @@ public class Cards21 {
 			        System.out.println("It's a tie!");
 			    }
 
-			    System.out.print("\nPlay again (y/n)? ");
-			    playAgain = input.next();
-			}
-		}
-    }
+	System.out.print("\nPlay again (y/n)? ");
+	playAgain = input.next();}
+}}
 }
 
 /**
