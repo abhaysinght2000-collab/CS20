@@ -10,9 +10,7 @@ package cards21;
 	
 
 	    /**
-	     * constructor
-	     * pre: none
-	     * post: A Hand object created with two dealt cards.
+	     A Hand object created with two dealt cards.
 	     */
 	    public DealCards() {
 	        card1 = new Card();
@@ -26,9 +24,9 @@ package cards21;
 	    }
 
 	    /**
-	     * Deals a third card to the hand.
-	     * pre: Hand currently has two cards.
-	     * post: A third card is added and score is updated.
+	     Deals a third card to the hand.
+	     Hand currently has two cards.
+	     A third card is added and score is updated.
 	     */
 	    public void hit() {
 	        card3 = new Card();
@@ -42,8 +40,8 @@ package cards21;
 
 	    /**
 	     * Returns the current score of the hand.
-	     * pre: none
-	     * post: The hand's point total has been returned.
+	 
+	     post: The hand's point total has been returned.
 	     */
 	    public int getScore() {
 	        return(score);
@@ -51,7 +49,7 @@ package cards21;
 
 	    /**
 	     * Returns a String that represents the Hand object.
-	     * pre: none
+	 
 	     * post: A string listing the cards and total has been returned.
 	     */
 	    public String toString() {
