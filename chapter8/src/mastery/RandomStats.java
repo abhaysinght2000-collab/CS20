@@ -1,7 +1,7 @@
 
 //Program RamdomStats.java
 //December 4, 2026
-//Generates 500 random numbers between 0 and 0, then displays the occurences of each number
+//Generates 500 random numbers between 0 and 500, then displays the occurences of each number
 
 
 package mastery;
